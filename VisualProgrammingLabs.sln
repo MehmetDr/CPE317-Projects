@@ -15,6 +15,10 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "03_Lab3_GraphicsDrawing", "
 EndProject
 Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "GraphicsDrawing", "03_Lab3_GraphicsDrawing\GraphicsDrawing.csproj", "{13367CD1-E510-442C-B167-D989F6FC0A3D}"
 EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "04_Lab4_BouncingBallAnimation", "04_Lab4_BouncingBallAnimation", "{986CA76E-882F-6B72-AE3B-A94E4598EF9F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BouncingBallAnimation", "04_Lab4_BouncingBallAnimation\BouncingBallAnimation.csproj", "{6AC296F7-1C4B-4881-8249-6AF304F973B2}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -61,6 +65,18 @@ Global
 		{13367CD1-E510-442C-B167-D989F6FC0A3D}.Release|x64.Build.0 = Release|Any CPU
 		{13367CD1-E510-442C-B167-D989F6FC0A3D}.Release|x86.ActiveCfg = Release|Any CPU
 		{13367CD1-E510-442C-B167-D989F6FC0A3D}.Release|x86.Build.0 = Release|Any CPU
+		{6AC296F7-1C4B-4881-8249-6AF304F973B2}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6AC296F7-1C4B-4881-8249-6AF304F973B2}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6AC296F7-1C4B-4881-8249-6AF304F973B2}.Debug|x64.ActiveCfg = Debug|Any CPU
+		{6AC296F7-1C4B-4881-8249-6AF304F973B2}.Debug|x64.Build.0 = Debug|Any CPU
+		{6AC296F7-1C4B-4881-8249-6AF304F973B2}.Debug|x86.ActiveCfg = Debug|Any CPU
+		{6AC296F7-1C4B-4881-8249-6AF304F973B2}.Debug|x86.Build.0 = Debug|Any CPU
+		{6AC296F7-1C4B-4881-8249-6AF304F973B2}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6AC296F7-1C4B-4881-8249-6AF304F973B2}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6AC296F7-1C4B-4881-8249-6AF304F973B2}.Release|x64.ActiveCfg = Release|Any CPU
+		{6AC296F7-1C4B-4881-8249-6AF304F973B2}.Release|x64.Build.0 = Release|Any CPU
+		{6AC296F7-1C4B-4881-8249-6AF304F973B2}.Release|x86.ActiveCfg = Release|Any CPU
+		{6AC296F7-1C4B-4881-8249-6AF304F973B2}.Release|x86.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
@@ -69,5 +85,6 @@ Global
 		{0AB2299F-E742-47F0-90AD-449AA158EF10} = {0F527E70-98D5-7C1B-2953-9B6587E60661}
 		{A6B26D92-3373-48EF-9BBA-712438853092} = {F66C9E39-EED4-4CAB-25B6-7A03972619CB}
 		{13367CD1-E510-442C-B167-D989F6FC0A3D} = {DEF1506C-A487-F2F5-42C0-5F8E55D51C25}
+		{6AC296F7-1C4B-4881-8249-6AF304F973B2} = {986CA76E-882F-6B72-AE3B-A94E4598EF9F}
 	EndGlobalSection
 EndGlobal
